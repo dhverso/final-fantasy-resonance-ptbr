@@ -5,7 +5,7 @@
 ![Idioma](https://img.shields.io/badge/idioma-Portugu%C3%AAs%20(BR)-009c3b)
 ![Plataforma](https://img.shields.io/badge/plataforma-PC-1b2838)
 ![Versão do jogo](https://img.shields.io/badge/vers%C3%A3o%20do%20jogo-Steam-555)
-![Release](https://img.shields.io/github/v/release/0xdhx0/final-fantasy-resonance-ptbr?include_prereleases&label=patch)
+![Release](https://img.shields.io/github/v/release/dhverso/final-fantasy-resonance-ptbr?include_prereleases&label=patch)
 ![Uso](https://img.shields.io/badge/uso-n%C3%A3o--comercial-c0392b)
 
 Tradução de fã do **Final Fantasy Resonance** (PC, Steam).
@@ -106,7 +106,7 @@ capítulo ou lugar e, se puder, mande um print. Toda correção de português ta
 
 ## 🙏 Créditos
 
-- **Tradução, revisão e ferramentas:** [0xdhx0](https://github.com/0xdhx0).
+- **Tradução, revisão e ferramentas:** [DHverso](https://github.com/dhverso).
 - **Fonte livre** usada nos letreiros da batalha: Liberation Sans (licença OFL).
 
 **Como foi feita:** a tradução usou ferramentas de IA. Todo o texto foi traduzido a partir do inglês com o contexto da
