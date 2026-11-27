@@ -107,6 +107,7 @@ capítulo ou lugar e, se puder, mande um print. Toda correção de português ta
 ## 🙏 Créditos
 
 - **Tradução, revisão e ferramentas:** [DHverso](https://github.com/dhverso).
+- **Acompanhe o DHverso:** [site](https://dhverso.com.br), [YouTube](https://www.youtube.com/@dhversobr) e [X](https://x.com/dhverso).
 - **Fonte livre** usada nos letreiros da batalha: Liberation Sans (licença OFL).
 
 **Como foi feita:** a tradução usou ferramentas de IA. Todo o texto foi traduzido a partir do inglês com o contexto da
