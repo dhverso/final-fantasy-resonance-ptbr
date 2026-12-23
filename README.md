@@ -68,6 +68,8 @@ São mais de 24 mil textos.
 Você precisa da sua **própria cópia** do **Final Fantasy Resonance** para **PC (Steam)**. **Este projeto não distribui
 o jogo.**
 
+Feita e testada na versão **1.0.2.0** do jogo (compilação 27109489 da Steam), em 23/12/2026.
+
 ## 💾 Instalação
 
 A tradução são 3 arquivos que o jogo carrega **por cima** dos arquivos originais. Nenhum arquivo do jogo é alterado.
