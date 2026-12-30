@@ -21,12 +21,10 @@ fim desta página).*
 
 | | |
 |---|---|
-| ![Tela de título](imagens/fotos/01.jpg) | ![Abertura com legenda](imagens/fotos/02.jpg) |
-| Tela de título | Abertura: a narração com legenda em português |
-| ![Narração da abertura](imagens/fotos/03.jpg) | ![Menu principal](imagens/fotos/04.jpg) |
-| Narração da abertura | Menu principal |
-| ![Comandos da batalha](imagens/fotos/05.jpg) | ![Magias na batalha](imagens/fotos/06.jpg) |
-| Comandos da batalha | Magias com os nomes oficiais (Fogo++, Nevasca++, Trovão++) |
+| ![Tela de título](imagens/fotos/01.jpg) | ![Narração da abertura](imagens/fotos/03.jpg) |
+| Tela de título | Narração da abertura |
+| ![Menu principal](imagens/fotos/04.jpg) | ![Comandos da batalha](imagens/fotos/05.jpg) |
+| Menu principal | Comandos da batalha |
 
 ## 📥 Download
 
